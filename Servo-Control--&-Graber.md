@@ -8,3 +8,7 @@ but for final use please use the Adafruit PCA9685 board.
 
 
 [Complete Setup Guide if you are confused ](https://learn.adafruit.com/16-channel-pwm-servo-driver?view=all)
+
+After all required installations, run the blinkatest.py to check all is ok from your raspberry side.  
+
+now give the connections as shown in picture
